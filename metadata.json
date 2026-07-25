@@ -1,0 +1,6 @@
+{
+  "name": "Aetheria",
+  "description": "Pure web-based Recovery and Prevention Platform with zero-typing GenAI de-escalation, emergency grounding, and privacy-first caregiver ping workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
